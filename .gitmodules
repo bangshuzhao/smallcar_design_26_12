@@ -1,0 +1,3 @@
+[submodule "sensors/astra/OpenNI_SDK"]
+	path = sensors/astra/OpenNI_SDK
+	url = https://github.com/orbbec/OpenNI_SDK.git
